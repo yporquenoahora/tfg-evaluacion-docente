@@ -1,0 +1,13 @@
+﻿# Resultados de evaluación
+*.json
+resultados/
+respuestas/
+
+# Archivos temporales
+*.tmp
+*.bak
+
+# Configuración local
+.vscode/
+.DS_Store
+Thumbs.db
